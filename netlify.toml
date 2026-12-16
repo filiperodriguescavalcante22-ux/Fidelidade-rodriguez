@@ -1,0 +1,53 @@
+[build]
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  external_node_modules = ["@electric-sql/pglite"]
+
+# Páginas
+[[redirects]]
+  from = "/"
+  to = "/entrar"
+  status = 302
+
+[[redirects]]
+  from = "/acesso/*"
+  to = "/acesso.html"
+  status = 200
+  force = true
+
+# API, QR Codes e atalho do QR individual passam pelo servidor
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/app/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/a/*"
+  to = "/.netlify/functions/app/a/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/qr-oficial.png"
+  to = "/.netlify/functions/app/qr-oficial.png"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/qr-oficial.svg"
+  to = "/.netlify/functions/app/qr-oficial.svg"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
+    Permissions-Policy = "camera=(self), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    X-Content-Type-Options = "nosniff"

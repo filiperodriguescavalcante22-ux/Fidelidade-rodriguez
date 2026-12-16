@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07142b">
+<meta name="robots" content="noindex,nofollow">
+<title>Administração | Barbearia Rodriguez</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div id="login" class="wrap" hidden>
+  <div id="brand-login"></div>
+  <form id="form-login" class="hero stack" novalidate>
+    <hr class="rule">
+    <h1>Área do proprietário</h1>
+    <label for="usuario">Usuário<input id="usuario" autocomplete="username" autocapitalize="none" required></label>
+    <label for="senha">Senha<input id="senha" type="password" autocomplete="current-password" required></label>
+    <p class="err" id="erro-login" role="alert"></p>
+    <button class="btn" type="submit" id="entrar">Entrar</button>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="top"><div class="in"><div id="brand-app"></div><span class="mute small" id="quem"></span></div></header>
+  <main class="wrap wide main" id="view" tabindex="-1"></main>
+  <nav class="nav" aria-label="Principal" id="nav"></nav>
+</div>
+<div id="camada"></div>
+
+<script src="/vendor/jsQR.js"></script>
+<script type="module" src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1f3f">
+<title>Meu cartão | Barbearia Rodriguez</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<main class="wrap">
+  <div id="brand"></div>
+  <div id="carregando" class="spin">Carregando seu cartão...</div>
+  <div id="conteudo" class="stack mt" hidden>
+    <div id="boasvindas" class="panel" hidden>
+      <h2 class="title" id="bv-titulo"></h2>
+      <p class="mute">Seu cartão digital está disponível. Agora você pode acompanhar seus carimbos diretamente pelo celular.</p>
+      <a class="btn gold mt" id="bv-wa" href="#" target="_blank" rel="noopener">Falar com a barbearia</a>
+    </div>
+
+    <div id="premio" class="reward" hidden>
+      <div class="lbl">Recompensa</div>
+      <h2>PARABÉNS! VOCÊ CONQUISTOU SUA RECOMPENSA!</h2>
+      <p>Agora você pode escolher seu serviço de recompensa na Barbearia Rodriguez.</p>
+    </div>
+
+    <div id="usada" class="panel" hidden>
+      <div class="lbl">Recompensa utilizada</div>
+      <p id="usada-txt" class="mute"></p>
+    </div>
+
+    <section class="fid" id="cartao" aria-label="Cartão fidelidade"></section>
+    <p class="center" id="status"></p>
+
+    <section class="panel">
+      <h2 class="title">Histórico</h2>
+      <ul class="hist" id="hist"></ul>
+    </section>
+
+    <section class="panel">
+      <h2 class="title">Meu código</h2>
+      <p class="mute small">Mostre este código ao barbeiro para ele localizar seu cartão. Escaneá-lo não adiciona carimbos sozinho.</p>
+      <button class="btn ghost mt" id="ver-qr" type="button">Mostrar meu código</button>
+      <div class="qrbox mt" id="qrbox" hidden><img id="qr-img" alt="Código individual do cartão" width="280" height="280"></div>
+    </section>
+
+    <section class="panel stack">
+      <h2 class="title">Contato</h2>
+      <a class="btn" id="c-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <div class="row">
+        <a class="btn ghost" id="c-ig1" href="#" target="_blank" rel="noopener">Instagram comercial</a>
+        <a class="btn ghost" id="c-ig2" href="#" target="_blank" rel="noopener">Instagram pessoal</a>
+      </div>
+    </section>
+    <button class="back center" id="sair" type="button">Sair deste aparelho</button>
+  </div>
+  <p class="err center" id="erro" role="alert"></p>
+</main>
+<script type="module" src="/js/cartao.js"></script>
+</body>
+</html>

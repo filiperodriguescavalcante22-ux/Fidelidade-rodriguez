@@ -1,0 +1,27 @@
+{
+  "name": "fidelidade-barbearia-rodriguez",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cartão fidelidade digital da Barbearia Rodriguez",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/sistema.test.js test/netlify.test.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "express": "^4.22.3",
+    "helmet": "^7.2.0",
+    "jsqr": "^1.4.0",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "serverless-http": "^3.2.0"
+  },
+  "devDependencies": {
+    "pngjs": "^7.0.0"
+  }
+}

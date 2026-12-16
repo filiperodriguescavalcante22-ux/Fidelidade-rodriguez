@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1f3f">
+<title>Cartão fidelidade | Barbearia Rodriguez</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<main class="wrap">
+  <div id="brand"></div>
+  <div id="inicio" class="hero">
+    <hr class="rule">
+    <h1>Cartão fidelidade digital</h1>
+    <p class="tag">Seu cuidado merece ser recompensado.</p>
+    <button class="btn" id="acessar" type="button">Acessar meu cartão</button>
+    <p class="mute small center" id="msg-inicio"></p>
+  </div>
+
+  <form id="cadastro" class="hero stack" hidden novalidate>
+    <hr class="rule">
+    <h1>Crie seu cartão</h1>
+    <p class="mute">Preencha uma vez. Depois seu cartão abre direto neste celular.</p>
+    <label for="nome">Nome completo<input id="nome" name="nome" autocomplete="name" required></label>
+    <label for="whatsapp">WhatsApp<input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(99) 98436-0000" required></label>
+    <label for="instagram">Instagram<input id="instagram" name="instagram" autocapitalize="none" autocorrect="off" placeholder="@seuusuario" required></label>
+    <p class="err" id="erro" role="alert"></p>
+    <button class="btn" id="criar" type="submit">Criar meu cartão</button>
+    <a class="btn ghost" id="ja-tenho" href="#">Já tenho cadastro</a>
+  </form>
+
+  <div id="recuperar" class="hero stack" hidden>
+    <hr class="rule">
+    <h1>Já tenho cadastro</h1>
+    <p class="mute">Por segurança, o acesso ao cartão em outro celular é liberado pelo barbeiro. Chame no WhatsApp e ele envia um link só seu.</p>
+    <a class="btn" id="wa-recuperar" href="#">Pedir meu link no WhatsApp</a>
+    <button class="btn ghost" id="voltar" type="button">Voltar</button>
+  </div>
+
+  <footer class="mt2 center mute small">Barbearia Rodriguez</footer>
+</main>
+<script type="module" src="/js/entrar.js"></script>
+</body>
+</html>
